@@ -1,0 +1,38 @@
+Cyber Risk Management
+---------------------
+When a system is at risk to cyber threats, it needs cyber protections.
+Never assume a system is unexploitable. It is just a matter of time and resources.
+
+What is "risk"?
+    > Risk = impact * likelihood
+        > Impact:
+            > Look at CVSS score
+            > Impact Subscore range: 0-10
+            > Factors: CIA Triad
+        > Likelihood:
+            > Look at CVSS score
+            > Exploitability Subscore range: 0-10
+            > Factors:
+                > Access Vector
+                > Attack Complexity
+                > Authentication
+            > Threat Actors
+                > Different types of threat actors have different sophistication
+                > Script Kiddies: Not very advanced
+                > Hacker Organizations: Actual hackers, somewhat advanced
+                > Nations: Advanced Persistent Threat (APT)
+    > The potential for a threat actor to exploit a vulnerability
+    > Each risk poses potential impacts and has different ease of exploitability 
+
+Five Phases of Risk Management
+    1. Identify Mission Essential Functions (MEFs)
+    2. Identify Vulnerabilites
+    3. Identify Threats
+    4. Determine Risk
+    5. Choose a Risk Response
+        Common Risk Responses
+            > Reduce - reduce the impact or the likelihood of a risk
+            > Avoid - Stop producing the MEF
+            > Transfer - Hire a third-party company to supply the MEF
+            > Accept - No countermeasure is deployed
+
